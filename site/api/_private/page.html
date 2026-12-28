@@ -253,6 +253,12 @@ header{position:sticky;top:0;z-index:3;background:#f6f5ef}html{scroll-padding-to
 .outcome div{background:white;border-radius:9px;padding:12px 16px}
 .outcome b{display:block;font-size:26px;color:#075d4f}
 #process p{margin:9px 0 0;font-size:15px}
+.budget{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:-8px 0 20px;color:#075d4f}
+.budget small{font-size:13px}
+.path a{display:flex;flex-direction:column;align-items:center;align-self:stretch}
+.path a small{display:block;font-size:13px;font-weight:500;padding-top:6px;margin-top:auto;font-variant-numeric:tabular-nums}
+.path a[aria-current] small{color:#075d4f;font-weight:750}
+@media(max-width:540px){.budget{gap:4px 10px}.budget small{font-size:12px}.path a small{font-size:12px}}
 </style>
 <header><b>ShortUs / Review</b><nav class="tabs" aria-label="과제 메뉴"><a href="#review">대본 검토실</a><a href="#log">아이디에이션 구조실</a><a href="#method">아키텍쳐 설명실</a></nav></header>
 <main><section data-view="review"><div id="form">
@@ -389,7 +395,8 @@ gap은 [대본이 답해야 할 가장 중요한 질문,답을 주는 장면번�
 </section>
 <section data-view="log" class="doc story" hidden>
 <div class="storybar"><b>사고의 흐름</b><div><button id="storyBack" aria-label="뒤로가기">← 뒤로가기</button><span id="position" aria-live="polite"></span><button id="storyNext" aria-label="앞으로 가기">앞으로 가기 →</button></div></div>
-<nav class="path" aria-label="사고 흐름"><a href="#log"><span>01</span>문제 정의</a><a href="#log-2"><span>02</span>서비스 분석</a><a href="#log-3"><span>03</span>생략과 왜곡의 경계</a><a href="#log-4"><span>04</span>매력적인 대본이란?</a><a href="#log-5"><span>05</span>매력도 측정</a><a href="#log-6"><span>06</span>판정기 검증</a><a href="#log-7"><span>07</span>판단이 갈린 이유</a><a href="#log-8"><span>08</span>실전 검증</a></nav>
+<div class="budget"><b>총 7시간 30분</b></div>
+<nav class="path" aria-label="사고 흐름"><a href="#log"><span>01</span>문제 정의<small>20분</small></a><a href="#log-2"><span>02</span>서비스 분석<small>25분</small></a><a href="#log-3"><span>03</span>생략과 왜곡의 경계<small>65분</small></a><a href="#log-4"><span>04</span>매력적인 대본이란?<small>20분</small></a><a href="#log-5"><span>05</span>매력도 측정<small>50분</small></a><a href="#log-6"><span>06</span>판정기 검증<small>115분</small></a><a href="#log-7"><span>07</span>판단이 갈린 이유<small>70분</small></a><a href="#log-8"><span>08</span>실전 검증<small>85분</small></a></nav>
 <article class="chapter" hidden>
 <h1 tabindex="-1">좋은 대본이란 무엇인가?</h1>
 <div class="narrative">
@@ -603,12 +610,11 @@ gap은 [대본이 답해야 할 가장 중요한 질문,답을 주는 장면번�
 <p>두 점수를 합산하지 않아도 같은 오류가 여러 판단에 영향을 줬다. 다만 두 편 모두 결론이 틀렸고 각 한 번만 평가했다. 이 비교만으로 사실 오류가 매력도를 얼마나 낮추는지, 같은 평가가 반복될지는 알 수 없다.</p>
 <p class="mode-note">v3 동결 후 추가 관찰 · 기존 저장 응답 1건과 신규 구독 모델 응답 1건 · 기존 검증 집계와 배점 유지</p>
 </div>
-<aside class="takeaway"><strong>이번 과제는 편집자가 렌더링 전에 고칠 장면을 찾고, 그 이유를 원문에서 확인할 수 있는 지점에서 마쳤다.</strong><br>총 작업 시간 약 7시간 30분</aside>
+<aside class="takeaway"><strong>이번 과제는 편집자가 렌더링 전에 고칠 장면을 찾고, 그 이유를 원문에서 확인할 수 있는 지점에서 마쳤다.</strong></aside>
 <a class="story-link" href="#review">대본 검토실에서 직접 확인하기 <span aria-hidden="true">→</span></a>
 </article>
 <details class="archive"><summary>전체 결정 기록과 작업 시간 <small>2026. 12. 28 · 우종호</small></summary>
-<aside><b>총 작업 시간 약 7시간 30분 · 본인 추산</b>
-<p>이전 중간 추정치인 약 1시간 35분은 기록이 남은 구간만 합한 값이다. 초기 논의 약 30분, 첫 구현 5분, 보강 10분, 통합 6분, v3 구현과 실험 10~15분을 합쳐 약 61~66분이었다. 이후 Mac 배포와 제출 사이트 통합은 15시 53분부터 약 30여 분이 걸렸다. 승인 대기가 포함된 경과 시간이며 이전 조사와 기록이 없는 논의 시간은 별도다.</p></aside>
+
 <p>대화와 실험 기록을 바탕으로 복원했다. AI 도구를 조사, 구현, 반복 평가와 문서 정리에 활용했다.</p>
 <ol class="timeline"><li><b>영상으로 비교했다.</b>도서관 영상에서 글자 움직임과 효과음 때문에 선호가 달라졌다. 대본에 책임을 물을 수 있는 부분을 분리하려고 렌더링 전 장면만 비교하기로 했다.</li><li><b>조회수를 정답 후보로 삼았다.</b>같은 채널과 유사 소재로 좁혀도 편집과 노출의 영향을 분리하기 어려웠다. 이후 조회수 예측은 검증 목표에서 뺐다.</li><li><b>충실도와 매력도를 분리했다.</b>사실을 덜 말하면 오류도 줄어든다. 핵심 설명을 지운 대본이 유리해지지 않도록 두 점수를 함께 표시하기로 했다.</li><li><b>모든 장르에서 AI 개발 사례로 좁혔다.</b>검증 표본이 적고 사용자가 직접 이유를 설명할 수 있는 영역이 필요했다. 기존 문제를 다른 관점으로 풀어낸 글을 우선했다.</li><li><b>자유 평가와 등급 판정을 시험했다.</b>같은 원문의 설명을 약화한 6쌍에서 v2 단독 등급은 2쌍만 하락했다. 상대 비교에서는 AI 평가 24표가 모두 원본을 택했다. 두 평가가 묻는 질문이 달랐다.</li><li><b>원문을 먼저 요약하던 방식을 바꿨다.</b>Addy Osmani의 글에서 사람이 AI에 맡길 목표를 스스로 줄인다는 논점이 중요했다. 사전 요약이 이 논점을 지울 수 있어 원문을 사용한 대본과 초기 해설 기반 사례를 구분했다.</li><li><b>v3 기준을 고정했다.</b>하나의 모범 답안을 닮은 정도보다 근거를 설명할 수 있는 항목별 점수를 택했다. 이미 결과를 보고 개선한 표본은 회귀 시험으로 취급했다. 의역 미달 결과를 남겼다.</li><li><b>도입과 보상을 다시 검토했다.</b>장면별 피드백에서 “왜 끝났다고 판단했는가”라는 질문에 역할 분리라는 방법만으로는 답이 되지 않았다. 첫 문장만 보고 기대를 기록하는 실험을 제안했다. 이후 평가 편의를 위해 한 편 전체를 읽는 방식도 썼다. 두 조건의 결과는 섞지 않는다.</li><li><b>신규 15편을 별도 취급했다.</b>첫 평가에서 흐름은 좋지만 적용 결과가 궁금하다는 의견이 나왔다. 결과가 원문에 없으면 만들어내도록 요구할 수 없다. 자료 보관 과정에서 신규 15편 전체의 본문을 재확인하지 못했으므로 이 묶음의 성능 수치는 보고하지 않는다.</li><li><b>제출본을 분리했다.</b>기존 판정 규칙과 저장 응답은 유지했다. 실행기에서 같은 이름으로 보고서를 다시 저장하려다 실패해 실행별 폴더로 분리했다. 단위 시험과 점수 재생은 별도로 확인했다.</li>
 <li><b>배포 환경을 바꿨다.</b>초기 패키지는 로컬 모델을 쓰도록 구성했다. 최종 시연에서는 Vercel이 입력을 전달하고 Mac mini에서 운영자 승인 후 Codex가 평가한다. 모델이 달라져 저장 응답 재현과 실시간 검증을 구분했다.</li>
